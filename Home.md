@@ -1,4 +1,19 @@
 # Transactionservice Api Wiki
+
+## Building The Project
+
+The project compiles with JDK 1.7 and Maven as build tool and to also manage dependencies.
+
+Import as an existing Maven Project
+
+Use Maven Build -> clean install 
+
+Start apache server and make it point to http://localhost:8080 then change the server.xml and put the 
+<Context> path to "/" to make possibile calls like: 
+* http://localhost:8080/transactionservice/types/cars
+
+Add the project to the server instance and restart
+
 ## Description
 
 This is RESTful web service that stores some transactions in memory and returns information about those transactions. 
@@ -56,17 +71,4 @@ Some simple examples would be:
 
 * GET /transactionservice/sum/11 => {"sum":10000}
 
-## Building The Project
-
-The project compiles with JDK 1.7 and Maven as build tool and to also manage dependencies.
-
-Import as an existing Maven Project
-
-Use Maven Build -> clean install 
-
-Start apache server and make it point to http://localhost:8080 then change the server.xml and put the 
-<Context> path to "/" to make possibile calls like: 
-* http://localhost:8080/transactionservice/types/cars
-
-Add the project to the server instance and restart
 
